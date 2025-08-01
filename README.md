@@ -85,7 +85,3 @@ Visit http://localhost:5173 to see the app.
 ## Contributing
 
 Feel free to open issues and pull requests. All contributions are welcome!
-
-## License
-
-MIT License - see LICENSE file for details.
